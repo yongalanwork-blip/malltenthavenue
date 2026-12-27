@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TENTH AVENUE BANDUNG — Destinasi Belanja, Kuliner & Gaya Hidup di Bandung Timur</title>
+<meta name="description" content="Tenth Avenue Mall Bandung — pusat perbelanjaan gaya hidup keluarga di Jl. Soekarno Hatta No. 526, Bandung. Direktori tenant, event & promo, sewa kios dan atrium.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1E293B;
+  --ink-deep:#0F172A;
+  --ink-soft:#475569;
+  --gold:#D97706;
+  --gold-soft:#F59E0B;
+  --gold-deep:#B45309;
+  --paper:#FFFFFF;
+  --mist:#F8FAFC;
+  --line:#E2E8F0;
+  --green:#16A34A;
+  --red:#DC2626;
+  --radius:16px;
+  --shadow:0 24px 60px -32px rgba(15,23,42,.45);
+  --shadow-sm:0 10px 30px -18px rgba(15,23,42,.35);
+  --max:1240px;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Plus Jakarta Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;line-height:1.1;margin:0;letter-spacing:-.015em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--gold);color:#fff}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.eyebrow{
+  font-family:var(--sans);
+  font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;margin-bottom:18px;display:inline-flex;align-items:center;gap:12px;
+}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);display:block}
+.section{padding:112px 0;position:relative}
+.section--mist{background:var(--mist)}
+.section-head{max-width:760px;margin-bottom:52px}
+.section-head h2{font-size:clamp(30px,4.2vw,50px);letter-spacing:-.02em}
+.section-head p{margin-top:20px;color:var(--ink-soft);font-size:17px;max-width:640px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:15px 28px;border-radius:999px;font-size:14.5px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s,box-shadow .3s;
+  font-family:var(--sans);letter-spacing:.01em;line-height:1;
+}
+.btn svg{transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn--gold{background:var(--gold);color:#fff;box-shadow:0 12px 28px -14px rgba(217,119,6,.8)}
+.btn--gold:hover{background:var(--gold-deep);transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(217,119,6,.85)}
+.btn--ink{background:var(--ink);color:#fff}
+.btn--ink:hover{background:var(--ink-deep);transform:translateY(-2px)}
+.btn--ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn--ghost:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.7)}
+.btn--outline{border-color:var(--line);color:var(--ink);background:#fff}
+.btn--outline:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ---------- SCROLL PROGRESS ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-soft));z-index:200;transition:width .1s linear}
+
+/* ---------- TOP BAR ---------- */
+.topbar{background:var(--ink-deep);color:#94A3B8;font-size:12px;letter-spacing:.02em}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;height:42px}
+.topbar span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.topbar .dot{width:6px;height:6px;border-radius:50%;background:var(--gold-soft);display:inline-block;box-shadow:0 0 0 3px rgba(245,158,11,.18);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(245,158,11,.18)}50%{box-shadow:0 0 0 6px rgba(245,158,11,.05)}}
+.topbar-right{display:flex;gap:26px}
+@media(max-width:860px){.topbar-right{display:none}.topbar .wrap{justify-content:center}}
+
+/* ---------- HEADER ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);
+  backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid rgba(226,232,240,.9);
+  transition:box-shadow .35s,background .35s;
+}
+.site-header.scrolled{box-shadow:0 12px 30px -24px rgba(15,23,42,.5);background:rgba(255,255,255,.96)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px;transition:height .35s var(--ease)}
+.site-header.scrolled .wrap{height:72px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand-mark{
+  width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--gold-soft);
+  display:grid;place-items:center;font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:-.02em;
+  position:relative;overflow:hidden;flex:none;
+}
+.brand-mark::after{content:"";position:absolute;inset:0;border:1px solid rgba(245,158,11,.35);border-radius:12px}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-text b{font-family:var(--display);font-size:17px;letter-spacing:.05em;font-weight:600}
+.brand-text small{font-size:9.5px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;margin-top:4px;font-weight:600}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{font-size:14px;font-weight:500;color:var(--ink-soft);position:relative;padding:8px 0;transition:color .25s}
+.nav a::after{content:"";position:absolute;left:0;bottom:2px;width:0;height:1.5px;background:var(--gold);transition:width .3s var(--ease)}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{width:100%}
+.header-cta{display:flex;align-items:center;gap:12px}
+.header-cta .btn{padding:13px 24px;font-size:13.5px}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;transition:.25s}
+.burger:hover{border-color:var(--gold)}
+.burger span{width:18px;height:1.5px;background:var(--ink);display:block;transition:.3s var(--ease)}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+@media(max-width:1100px){
+  .nav{display:none}
+  .burger{display:flex}
+  .header-cta .btn{display:none}
+}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;padding:8px 0 20px}
+.mobile-nav.open{display:block;animation:slideDown .3s var(--ease)}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mobile-nav a{display:block;padding:16px 28px;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+.mobile-nav a:hover{color:var(--gold)}
+.mobile-nav .btn{margin:20px 28px 0;width:calc(100% - 56px);border-bottom:0}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:700px;display:flex;align-items:center;color:#fff;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;background:url("images/rri.jpg") center 42%/cover no-repeat;transform:scale(1.06);animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(15,23,42,.95) 0%,rgba(15,23,42,.86) 40%,rgba(15,23,42,.5) 78%,rgba(15,23,42,.35) 100%);
+}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:180px;background:linear-gradient(180deg,transparent,rgba(15,23,42,.55));z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-top:84px;padding-bottom:120px}
+.hero-inner{max-width:800px}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:999px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:28px;font-weight:600;
+  backdrop-filter:blur(8px);
+}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--gold-soft);display:block}
+.hero h1{font-size:clamp(36px,5.6vw,68px);letter-spacing:-.025em;line-height:1.04;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--gold-soft);font-weight:400}
+.hero-sub{margin-top:26px;font-size:clamp(15.5px,1.6vw,19px);color:#CBD5E1;max-width:600px;line-height:1.7}
+.search-shell{
+  margin-top:40px;background:#fff;border-radius:20px;padding:10px;display:flex;gap:10px;align-items:center;
+  box-shadow:0 30px 60px -24px rgba(0,0,0,.65);max-width:660px;border:1px solid rgba(255,255,255,.6);
+  transition:box-shadow .3s,transform .3s var(--ease);
+}
+.search-shell:focus-within{box-shadow:0 30px 70px -20px rgba(0,0,0,.7),0 0 0 4px rgba(217,119,6,.25);transform:translateY(-2px)}
+.search-icon{flex:none;margin-left:14px;color:#94A3B8;display:flex}
+.search-shell input{
+  flex:1;border:0;outline:0;padding:15px 8px;font-size:15px;font-family:var(--sans);color:var(--ink);background:transparent;min-width:0;
+}
+.search-shell input::placeholder{color:#94A3B8}
+.search-shell .btn{padding:15px 26px;white-space:nowrap}
+.search-hint{margin-top:16px;font-size:12.5px;color:#CBD5E1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip-mini{
+  border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;color:#fff;
+  background:rgba(255,255,255,.05);cursor:pointer;font-family:var(--sans);transition:.25s;backdrop-filter:blur(4px);
+}
+.chip-mini:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-1px)}
+.hero-actions{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:760px){
+  .hero{min-height:auto}
+  .hero .wrap{padding-top:64px;padding-bottom:96px}
+  .search-shell{flex-direction:column;align-items:stretch;padding:12px}
+  .search-icon{display:none}
+  .search-shell input{padding:14px 16px;border:1px solid var(--line);border-radius:12px}
+  .search-shell .btn{width:100%}
+}
+
+/* ---------- HERO STATS (floating card) ---------- */
+.hero-stats{position:relative;z-index:5;margin-top:-64px}
+.hero-stats .wrap{padding:0 28px}
+.stats-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden;
+}
+.stat{padding:30px 28px;position:relative}
+.stat + .stat::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:1px;background:var(--line)}
+.stat b{display:block;font-family:var(--display);font-size:clamp(22px,2.4vw,30px);color:var(--ink);letter-spacing:-.02em;line-height:1.15}
+.stat b span{color:var(--gold)}
+.stat span{font-size:12.5px;color:var(--ink-soft);letter-spacing:.02em;display:block;margin-top:6px}
+@media(max-width:860px){
+  .stats-card{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3)::before{display:none}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .stat{padding:24px 22px}
+}
+
+/* ---------- MARQUEE ---------- */
+.marquee{overflow:hidden;border-bottom:1px solid var(--line);background:#fff;padding:18px 0;position:relative}
+.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
+.marquee::before{left:0;background:linear-gradient(90deg,#fff,transparent)}
+.marquee::after{right:0;background:linear-gradient(270deg,#fff,transparent)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:marquee 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--display);font-size:17px;color:#94A3B8;letter-spacing:.02em;white-space:nowrap;display:inline-flex;align-items:center;gap:44px}
+.marquee-track span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.6}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- ABOUT ---------- */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+.about-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);margin:0}
+.about-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11;transition:transform 1.2s var(--ease)}
+.about-media:hover img{transform:scale(1.04)}
+.about-media figcaption{
+  position:absolute;left:18px;bottom:18px;background:rgba(15,23,42,.78);color:#E2E8F0;
+  font-size:11.5px;padding:8px 14px;border-radius:999px;letter-spacing:.04em;backdrop-filter:blur(8px);
+}
+.about h2{font-size:clamp(28px,3.6vw,42px)}
+.about p{margin-top:20px;color:var(--ink-soft);font-size:16.5px}
+.about p em{font-style:italic;color:var(--ink)}
+.about-facts{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}
+.fact{border-left:2px solid var(--gold);padding-left:16px}
+.fact b{display:block;font-size:15px;font-weight:600}
+.fact span{font-size:13px;color:var(--ink-soft)}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:40px}}
+
+/* ---------- DIRECTORY ---------- */
+.filters{display:flex;flex-direction:column;gap:18px;margin-bottom:36px}
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.filter-label{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:700;margin-right:8px;min-width:64px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 20px;
+  font-size:13.5px;font-weight:500;color:var(--ink-soft);cursor:pointer;font-family:var(--sans);transition:.25s var(--ease);
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 10px 22px -14px rgba(15,23,42,.8)}
+.chip.active:hover{color:#fff}
+.dir-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.dir-meta p{font-size:13.5px;color:var(--ink-soft)}
+.dir-meta b{color:var(--ink);font-weight:700}
+.tenant-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:22px}
+.tenant-card{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s;
+  animation:cardIn .5s var(--ease) both;
+}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tenant-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#CBD5E1}
+.tenant-top{height:132px;display:grid;place-items:center;position:relative;background:linear-gradient(160deg,#F8FAFC,#EEF2F7);overflow:hidden}
+.tenant-top::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(217,119,6,.12),transparent 60%);opacity:0;transition:opacity .4s}
+.tenant-card:hover .tenant-top::after{opacity:1}
+.tenant-logo{
+  width:68px;height:68px;border-radius:18px;display:grid;place-items:center;
+  font-family:var(--display);font-size:22px;font-weight:600;color:#fff;letter-spacing:-.02em;
+  box-shadow:0 14px 26px -14px rgba(15,23,42,.6);transition:transform .4s var(--ease);
+}
+.tenant-card:hover .tenant-logo{transform:scale(1.06) rotate(-2deg)}
+.tenant-floor{
+  position:absolute;top:14px;right:14px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:5px 12px;font-size:10.5px;font-weight:700;letter-spacing:.1em;color:var(--ink);
+}
+.tenant-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tenant-body h3{font-size:19px;line-height:1.25}
+.tenant-cat{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.tenant-hours{font-size:13px;color:var(--ink-soft);display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.tenant-hours svg{flex:none;color:var(--gold)}
+.tag-confirm{
+  display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;
+  background:#FEF3C7;color:#92400E;border-radius:6px;padding:3px 8px;font-weight:700;margin-left:6px;vertical-align:middle;
+}
+.empty-state{
+  grid-column:1/-1;border:1px dashed #CBD5E1;border-radius:var(--radius);padding:56px 24px;text-align:center;color:var(--ink-soft);background:#fff;
+}
+.empty-state b{display:block;color:var(--ink);font-size:19px;margin-bottom:8px;font-family:var(--display);font-weight:500}
+.dir-note{margin-top:30px;font-size:12.5px;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:20px;line-height:1.7}
+
+/* ---------- EVENTS ---------- */
+.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.event-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.event-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.event-visual{height:190px;position:relative;display:flex;align-items:flex-end;padding:20px;overflow:hidden}
+.event-visual span{position:relative;z-index:2;color:#fff;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.event-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.05),rgba(15,23,42,.8))}
+.event-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.18),transparent 55%);transition:transform .8s var(--ease)}
+.event-card:hover .event-visual::before{transform:scale(1.3)}
+.ev-1{background:linear-gradient(135deg,#1E293B,#334155)}
+.ev-2{background:linear-gradient(135deg,#92400E,#D97706)}
+.ev-3{background:linear-gradient(135deg,#0F172A,#475569)}
+.event-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.event-body h3{font-size:21px}
+.event-body p{font-size:14.5px;color:var(--ink-soft)}
+.event-status{
+  align-self:flex-start;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;
+  padding:6px 12px;border-radius:999px;background:var(--mist);color:var(--ink-soft);border:1px solid var(--line);
+}
+.event-status.live{background:#DCFCE7;color:#166534}
+@media(max-width:900px){.event-grid{grid-template-columns:1fr}}
+
+/* ---------- SOCIAL ---------- */
+.social-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.social-card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.social-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.social-visual{height:200px;position:relative;display:grid;place-items:center;color:#fff;overflow:hidden}
+.social-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.16),transparent 60%);transition:transform .8s var(--ease)}
+.social-card:hover .social-visual::before{transform:scale(1.4)}
+.social-visual .glyph{font-family:var(--display);font-size:46px;opacity:.9;position:relative;z-index:1;transition:transform .5s var(--ease)}
+.social-card:hover .social-visual .glyph{transform:scale(1.1)}
+.social-badge{
+  position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:7px;z-index:2;
+  background:rgba(15,23,42,.72);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 13px;font-size:11px;font-weight:600;letter-spacing:.04em;
+  backdrop-filter:blur(8px);
+}
+.social-badge svg{width:13px;height:13px}
+.social-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.social-body p{font-size:14px;color:var(--ink-soft)}
+.social-body .handle{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.03em}
+.sv-1{background:linear-gradient(140deg,#1E293B,#475569)}
+.sv-2{background:linear-gradient(140deg,#7C2D12,#D97706)}
+.sv-3{background:linear-gradient(140deg,#0F172A,#1E293B)}
+.sv-4{background:linear-gradient(140deg,#334155,#64748B)}
+.sv-5{background:linear-gradient(140deg,#B45309,#F59E0B)}
+.sv-6{background:linear-gradient(140deg,#1E293B,#0F172A)}
+@media(max-width:900px){.social-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.social-grid{grid-template-columns:1fr}}
+
+/* ---------- LEASING ---------- */
+.leasing{background:var(--ink-deep);color:#fff;position:relative;overflow:hidden}
+.leasing::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0%,#000 20%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 20%,transparent 75%);
+}
+.leasing::after{content:"";position:absolute;top:-160px;right:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(217,119,6,.22),transparent 65%);pointer-events:none}
+.leasing .wrap{position:relative;z-index:1}
+.leasing .section-head p{color:#94A3B8}
+.leasing .eyebrow{color:var(--gold-soft)}
+.leasing .eyebrow::before{background:var(--gold-soft)}
+.tabs{display:inline-flex;gap:6px;flex-wrap:wrap;margin-bottom:40px;padding:6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.tab{
+  border:0;background:transparent;color:#CBD5E1;
+  border-radius:999px;padding:13px 24px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:var(--sans);transition:.3s var(--ease);
+}
+.tab:hover{color:#fff}
+.tab.active{background:var(--gold);color:#fff;box-shadow:0 12px 26px -14px rgba(217,119,6,.9)}
+.leasing-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.unit-list{display:flex;flex-direction:column;gap:12px}
+.unit{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:18px 20px;background:rgba(255,255,255,.04);
+  transition:background .3s,border-color .3s,transform .3s var(--ease);
+}
+.unit:hover{background:rgba(255,255,255,.08);border-color:rgba(245,158,11,.4);transform:translateX(4px)}
+.unit h4{font-size:16px;font-family:var(--sans);font-weight:600;letter-spacing:0}
+.unit small{display:block;font-size:12.5px;color:#94A3B8;margin-top:4px}
+.badge{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:7px 13px;border-radius:999px;white-space:nowrap}
+.badge--free{background:rgba(22,163,74,.16);color:#4ADE80;border:1px solid rgba(22,163,74,.45)}
+.badge--taken{background:rgba(220,38,38,.14);color:#FCA5A5;border:1px solid rgba(220,38,38,.45)}
+.unit-note{margin-top:20px;font-size:12.5px;color:#94A3B8;line-height:1.7}
+.unit-note b{color:#CBD5E1}
+.form-card{background:#fff;color:var(--ink);border-radius:22px;padding:34px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.form-card h3{font-size:24px;margin-bottom:8px}
+.form-card > p{font-size:13.5px;color:var(--ink-soft);margin-bottom:24px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:12px;font-weight:600;margin-bottom:8px;letter-spacing:.02em;color:var(--ink)}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14.5px;
+  font-family:var(--sans);color:var(--ink);background:#fff;outline:0;transition:.25s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(217,119,6,.12)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-card .btn{width:100%;margin-top:8px}
+.form-status{
+  margin-top:18px;border-radius:14px;padding:16px 18px;font-size:13.5px;line-height:1.6;display:none;
+}
+.form-status.show{display:block;animation:cardIn .35s var(--ease)}
+.form-status.info{background:#FEF3C7;border:1px solid #FCD34D;color:#78350F}
+.form-status.error{background:#FEE2E2;border:1px solid #FCA5A5;color:#7F1D1D}
+.form-status b{display:block;margin-bottom:4px}
+.form-status .copy-btn{
+  margin-top:12px;border:1px solid #B45309;background:#fff;color:#92400E;border-radius:10px;
+  padding:9px 16px;font-size:12.5px;font-weight:600;cursor:pointer;font-family:var(--sans);transition:.25s;
+}
+.form-status .copy-btn:hover{background:#B45309;color:#fff}
+@media(max-width:960px){.leasing-grid{grid-template-columns:1fr;gap:36px}}
+@media(max-width:520px){.field-row{grid-template-columns:1fr}.form-card{padding:26px 22px}}
+
+/* ---------- FOOTER ---------- */
+.footer{background:#0B1220;color:#94A3B8;padding:88px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:44px;padding-bottom:60px}
+.footer h4{color:#fff;font-size:12px;font-family:var(--sans);font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px}
+.footer p,.footer li{font-size:14px;line-height:1.8}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer a:hover{color:var(--gold-soft)}
+.footer-brand .brand-text b{color:#fff}
+.footer-brand p{margin-top:20px;max-width:330px;color:#94A3B8}
+.facility-list li{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.facility-list .ico{width:28px;height:28px;border-radius:9px;background:rgba(217,119,6,.16);display:grid;place-items:center;color:var(--gold-soft);font-size:12px;font-weight:700;flex:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#64748B}
+.social-links{display:flex;gap:10px;margin-top:22px}
+.social-links a{
+  width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.14);
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;letter-spacing:.02em;transition:.3s var(--ease);
+}
+.social-links a:hover{background:var(--gold);border-color:var(--gold);color:#fff;transform:translateY(-2px)}
+@media(max-width:960px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.footer-grid{grid-template-columns:1fr;gap:36px}}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+.hero-anim{opacity:0;transform:translateY(18px);animation:heroIn .9s var(--ease) forwards;animation-delay:var(--d,0ms)}
+@keyframes heroIn{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  .reveal,.hero-anim{opacity:1;transform:none;transition:none;animation:none}
+  .hero-bg{animation:none;transform:none}
+  .marquee-track{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <span><i class="dot"></i> Buka Setiap Hari · 10.00 – 22.00 WIB</span>
+    <div class="topbar-right">
+      <span>Jl. Soekarno Hatta No. 526, Bandung</span>
+      <span>Bandung Timur · Jawa Barat</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap">
+    <a href="#beranda" class="brand" aria-label="Tenth Avenue Bandung">
+      <span class="brand-mark">TA</span>
+      <span class="brand-text">
+        <b>TENTH AVENUE</b>
+        <small>Bandung</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#direktori">Direktori Tenant</a>
+      <a href="#event">Event &amp; Promo</a>
+      <a href="#leasing">Sewa Tempat</a>
+      <a href="#info">Info &amp; Akses</a>
+    </nav>
+    <div class="header-cta">
+      <a href="#leasing" class="btn btn--gold">Ajukan Sewa Space</a>
+      <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#beranda">Beranda</a>
+    <a href="#direktori">Direktori Tenant</a>
+    <a href="#event">Event &amp; Promo</a>
+    <a href="#leasing">Sewa Tempat (Leasing)</a>
+    <a href="#info">Info &amp; Akses</a>
+    <a href="#leasing" class="btn btn--gold">Ajukan Sewa Space</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="hero-bg" role="img" aria-label="Fasad Tenth Avenue Mall Bandung di Jl. Soekarno Hatta"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="hero-badge hero-anim" style="--d:80ms"><i></i> Bandung Timur · Sejak 2025</span>
+      <h1 class="hero-anim" style="--d:180ms">Destinasi Belanja, Kuliner &amp; Gaya Hidup Baru di <em>Bandung Timur</em></h1>
+      <p class="hero-sub hero-anim" style="--d:300ms">Temukan ratusan tenant pilihan, hiburan Cinema XXI, hingga area pameran strategis di Jl. Soekarno Hatta.</p>
+
+      <form class="search-shell hero-anim" id="heroSearch" role="search" style="--d:420ms">
+        <span class="search-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+        <input type="search" id="heroSearchInput" placeholder="Cari tenant atau kategori: Kopi, Restoran, Bioskop, Home Living…" aria-label="Cari tenant atau kategori">
+        <button type="submit" class="btn btn--gold">Cari</button>
+      </form>
+      <div class="search-hint hero-anim" style="--d:520ms">
+        <span>Populer:</span>
+        <button class="chip-mini" data-q="Kopi">Kopi</button>
+        <button class="chip-mini" data-q="Restoran">Restoran</button>
+        <button class="chip-mini" data-q="Bioskop">Bioskop</button>
+        <button class="chip-mini" data-q="Home Living">Home Living</button>
+      </div>
+
+      <div class="hero-actions hero-anim" style="--d:620ms">
+        <a href="#direktori" class="btn btn--gold">Lihat Direktori Tenant <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#leasing" class="btn btn--ghost">Ajukan Sewa Space</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hero-stats">
+  <div class="wrap">
+    <div class="stats-card reveal">
+      <div class="stat"><b>2 <span>Lantai</span></b><span>Area belanja &amp; kuliner</span></div>
+      <div class="stat"><b>3 <span>Teater</span></b><span>Cinema XXI · 484 kursi</span></div>
+      <div class="stat"><b>10.00–22.00</b><span>Buka setiap hari</span></div>
+      <div class="stat"><b>Jl. Soekarno Hatta</b><span>No. 526, Bandung</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Mitra10</span><span>Cinema XXI</span><span>Fore Coffee</span><span>Yoshinoya</span><span>Solaria</span><span>Funworld</span><span>Kidzlandia</span><span>Sport Station</span><span>Sociolla</span><span>Atria Furnishings</span>
+    <span>Mitra10</span><span>Cinema XXI</span><span>Fore Coffee</span><span>Yoshinoya</span><span>Solaria</span><span>Funworld</span><span>Kidzlandia</span><span>Sport Station</span><span>Sociolla</span><span>Atria Furnishings</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section">
+  <div class="wrap about reveal">
+    <div>
+      <span class="eyebrow">Tentang Tenth Avenue</span>
+      <h2>Ruang keluarga yang lebih dari sekadar tempat berbelanja</h2>
+      <p>Tenth Avenue adalah destinasi gaya hidup keluarga di Bandung yang menghadirkan pengalaman berbelanja, hiburan, dan rekreasi dalam satu tempat. Dikembangkan oleh CSA Group di bawah naungan PT Catur Sentosa Adiprana Tbk (IDX: CSAP), mal ini menempati bekas gedung hypermarket di kawasan Kiaracondong dan resmi dibuka pada 12 Februari 2025.</p>
+      <p>Dengan konsep <em>adaptive reuse</em> dan desain interior modern, Tenth Avenue menjadi pusat aktivitas keluarga dan komunitas di Bandung Timur — dari kebutuhan rumah, kuliner, hingga bioskop.</p>
+      <div class="about-facts">
+        <div class="fact"><b>CSA Group</b><span>Pengembang &amp; pemilik</span></div>
+        <div class="fact"><b>Albe Consulting</b><span>Manajemen mal</span></div>
+        <div class="fact"><b>32.318 m²</b><span>Luas lantai bruto</span></div>
+        <div class="fact"><b>2 Lantai</b><span>Ground Floor &amp; Lantai 1</span></div>
+      </div>
+    </div>
+    <figure class="about-media">
+      <img src="images/csa.jpg" alt="Render arsitektur Tenth Avenue Mall Bandung" loading="lazy">
+      <figcaption>Render arsitektur Tenth Avenue · sumber: CSA Group</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- DIRECTORY -->
+<section class="section section--mist" id="direktori">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Direktori Tenant</span>
+      <h2>Temukan tenant favorit Anda</h2>
+      <p>Filter berdasarkan kategori dan lantai, atau gunakan pencarian untuk menemukan nama tenant tertentu.</p>
+    </div>
+
+    <div class="filters reveal">
+      <div class="filter-row" id="catFilters">
+        <span class="filter-label">Kategori</span>
+        <button class="chip active" data-cat="all">Semua</button>
+        <button class="chip" data-cat="fnb">F&amp;B / Kuliner</button>
+        <button class="chip" data-cat="fashion">Fashion &amp; Lifestyle</button>
+        <button class="chip" data-cat="hiburan">Hiburan</button>
+        <button class="chip" data-cat="home">Home &amp; Living</button>
+        <button class="chip" data-cat="layanan">Layanan / ATM</button>
+      </div>
+      <div class="filter-row" id="floorFilters">
+        <span class="filter-label">Lantai</span>
+        <button class="chip active" data-floor="all">Semua Lantai</button>
+        <button class="chip" data-floor="GF">GF</button>
+        <button class="chip" data-floor="L1">L1</button>
+        <button class="chip" data-floor="L2">L2</button>
+      </div>
+    </div>
+
+    <div class="dir-meta reveal">
+      <p>Menampilkan <b id="tenantCount">0</b> tenant</p>
+      <button class="btn btn--outline" id="resetFilter" style="padding:11px 22px;font-size:13px">Reset filter</button>
+    </div>
+
+    <div class="tenant-grid" id="tenantGrid"></div>
+
+    <p class="dir-note">Daftar tenant disusun dari situs resmi Tenth Avenue, artikel RedDoorz, Wikipedia, dan liputan media. Beberapa tenant bertanda <span class="tag-confirm">Perlu konfirmasi</span> belum terverifikasi di sumber resmi — silakan konfirmasi ke manajemen mal. Jam buka dapat berbeda pada hari libur nasional.</p>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="section" id="event">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Event &amp; Promo</span>
+      <h2>Sedang Berlangsung &amp; Event Mendatang</h2>
+      <p>Agenda komunitas dan pameran di Tenth Avenue. Jadwal berikut adalah contoh format acara — tanggal dan detail resmi menyusul dari manajemen.</p>
+    </div>
+    <div class="event-grid">
+      <article class="event-card reveal" style="--d:0ms">
+        <div class="event-visual ev-1"><span>Pameran</span></div>
+        <div class="event-body">
+          <span class="event-status">Contoh agenda</span>
+          <h3>Home Renovation Expo</h3>
+          <p>Pameran kebutuhan renovasi rumah bersama Mitra10 dan Atria Furnishings &amp; Mattress — konsultasi desain, promo material, dan inspirasi interior.</p>
+        </div>
+      </article>
+      <article class="event-card reveal" style="--d:120ms">
+        <div class="event-visual ev-2"><span>Keluarga</span></div>
+        <div class="event-body">
+          <span class="event-status">Contoh agenda</span>
+          <h3>Bazaar Buku &amp; Mainan</h3>
+          <p>Bazar buku anak, mainan edukatif, dan aktivitas kreatif di area atrium — cocok untuk akhir pekan keluarga.</p>
+        </div>
+      </article>
+      <article class="event-card reveal" style="--d:240ms">
+        <div class="event-visual ev-3"><span>Musik</span></div>
+        <div class="event-body">
+          <span class="event-status">Contoh agenda</span>
+          <h3>Weekend Live Music</h3>
+          <p>Penampilan musisi lokal setiap akhir pekan di area kuliner dan atrium utama.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="section section--mist" id="sosial">
+  <div class="wrap">
+    <div class="social-head reveal">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">Media Sosial</span>
+        <h2>Live dari Instagram &amp; TikTok</h2>
+        <p>Ikuti keseharian, promo, dan event terbaru langsung dari akun resmi @tenthavenue_official.</p>
+      </div>
+      <a href="https://www.instagram.com/tenthavenue_official" target="_blank" rel="noopener" class="btn btn--ink">Ikuti Kami <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+
+    <div class="social-grid">
+      <article class="social-card reveal" style="--d:0ms">
+        <div class="social-visual sv-1">
+          <span class="social-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2a6.6 6.6 0 100 13.2 6.6 6.6 0 000-13.2zm0 10.9a4.3 4.3 0 110-8.6 4.3 4.3 0 010 8.6zm6.9-11.2a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg> Instagram</span>
+          <span class="glyph">TA</span>
+        </div>
+        <div class="social-body">
+          <span class="handle">@tenthavenue_official</span>
+          <p>Suasana atrium dan tenant baru di Tenth Avenue — update mingguan dari akun resmi.</p>
+        </div>
+      </article>
+
+      <article class="social-card reveal" style="--d:80ms">
+        <div class="social-visual sv-2">
+          <span class="social-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8a4.3 4.3 0 01-1-2.8h-3.1v12.1a2.6 2.6 0 11-1.8-2.5V9.4a5.7 5.7 0 105.9 5.7V9.3a7.4 7.4 0 004.3 1.4V7.6a4.3 4.3 0 01-4.3-1.8z"/></svg> TikTok</span>
+          <span class="glyph">▶</span>
+        </div>
+        <div class="social-body">
+          <span class="handle">@tenthavenue</span>
+          <p>Video singkat: spot foto, kuliner, dan hiburan keluarga di mal.</p>
+        </div>
+      </article>
+
+      <article class="social-card reveal" style="--d:160ms">
+        <div class="social-visual sv-3">
+          <span class="social-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2a6.6 6.6 0 100 13.2 6.6 6.6 0 000-13.2zm0 10.9a4.3 4.3 0 110-8.6 4.3 4.3 0 010 8.6zm6.9-11.2a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg> Instagram</span>
+          <span class="glyph">✦</span>
+        </div>
+        <div class="social-body">
+          <span class="handle">@tenthavenue_official</span>
+          <p>Promo tenant F&amp;B dan jadwal film Cinema XXI pekan ini.</p>
+        </div>
+      </article>
+
+      <article class="social-card reveal" style="--d:0ms">
+        <div class="social-visual sv-4">
+          <span class="social-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8a4.3 4.3 0 01-1-2.8h-3.1v12.1a2.6 2.6 0 11-1.8-2.5V9.4a5.7 5.7 0 105.9 5.7V9.3a7.4 7.4 0 004.3 1.4V7.6a4.3 4.3 0 01-4.3-1.8z"/></svg> TikTok</span>
+          <span class="glyph">▶</span>
+        </div>
+        <div class="social-body">
+          <span class="handle">@tenthavenue</span>
+          <p>Behind the scenes event dan bazar di atrium utama.</p>
+        </div>
+      </article>
+
+      <article class="social-card reveal" style="--d:80ms">
+        <div class="social-visual sv-5">
+          <span class="social-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2a6.6 6.6 0 100 13.2 6.6 6.6 0 000-13.2zm0 10.9a4.3 4.3 0 110-8.6 4.3 4.3 0 010 8.6zm6.9-11.2a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg> Instagram</span>
+          <span class="glyph">◎</span>
+        </div>
+        <div class="social-body">
+          <span class="handle">@tenthavenue_official</span>
+          <p>Dokumentasi acara komunitas dan kolaborasi tenant lokal.</p>
+        </div>
+      </article>
+
+      <article class="social-card reveal" style="--d:160ms">
+        <div class="social-visual sv-6">
+          <span class="social-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8a4.3 4.3 0 01-1-2.8h-3.1v12.1a2.6 2.6 0 11-1.8-2.5V9.4a5.7 5.7 0 105.9 5.7V9.3a7.4 7.4 0 004.3 1.4V7.6a4.3 4.3 0 01-4.3-1.8z"/></svg> TikTok</span>
+          <span class="glyph">▶</span>
+        </div>
+        <div class="social-body">
+          <span class="handle">@tenthavenue</span>
+          <p>Rekomendasi kuliner dan tempat nongkrong di Tenth Avenue.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LEASING -->
+<section class="section leasing" id="leasing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Leasing &amp; Exhibition</span>
+      <h2>Sewa Tempat di Tenth Avenue</h2>
+      <p>Peluang untuk brand, tenant permanen, dan Event Organizer — kios ritel, island booth, hingga atrium untuk bazar dan pameran.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab active" data-tab="kios" role="tab" aria-selected="true">Sewa Kios / Permanent Tenant</button>
+      <button class="tab" data-tab="atrium" role="tab" aria-selected="false">Sewa Atrium / Casual Leasing (Bazar &amp; Pameran)</button>
+    </div>
+
+    <div class="leasing-grid">
+      <div class="reveal">
+        <div class="unit-list" id="unitList"></div>
+        <p class="unit-note">Status unit di atas adalah <b>contoh ilustratif</b> untuk keperluan tampilan — bukan data ketersediaan resmi. Harga sewa, ukuran aktual, dan ketersediaan perlu dikonfirmasi ke tim leasing Tenth Avenue.</p>
+      </div>
+
+      <div class="form-card reveal" style="--d:120ms">
+        <h3>Ajukan Sewa Space</h3>
+        <p>Isi data berikut. Tim leasing akan menindaklanjuti pengajuan Anda.</p>
+        <form id="leaseForm" novalidate>
+          <div class="field">
+            <label for="fName">Nama Lengkap / Perusahaan</label>
+            <input type="text" id="fName" name="name" placeholder="Contoh: PT Nusantara Ritel" required>
+          </div>
+          <div class="field">
+            <label for="fBrand">Nama Brand</label>
+            <input type="text" id="fBrand" name="brand" placeholder="Contoh: Kopi Senja" required>
+          </div>
+          <div class="field">
+            <label for="fType">Pilihan Tipe Space</label>
+            <select id="fType" name="type" required>
+              <option value="">Pilih tipe space</option>
+              <option value="Kios / Permanent Tenant">Kios / Permanent Tenant</option>
+              <option value="Atrium / Casual Leasing (Bazar &amp; Pameran)">Atrium / Casual Leasing (Bazar &amp; Pameran)</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="fDate">Perkiraan Tanggal Mulai</label>
+              <input type="date" id="fDate" name="date" required>
+            </div>
+            <div class="field">
+              <label for="fDur">Durasi Sewa</label>
+              <input type="text" id="fDur" name="duration" placeholder="Contoh: 3 bulan / 7 hari" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fWa">Nomor WhatsApp</label>
+            <input type="tel" id="fWa" name="wa" placeholder="08xxxxxxxxxx" required>
+          </div>
+          <button type="submit" class="btn btn--gold">Kirim Pengajuan ke Tim Leasing</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / INFO -->
+<footer class="footer" id="info">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark">TA</span>
+          <span class="brand-text">
+            <b>TENTH AVENUE</b>
+            <small>Bandung</small>
+          </span>
+        </div>
+        <p>Destinasi gaya hidup keluarga di Bandung Timur — belanja, kuliner, hiburan, dan ruang komunitas dalam satu tempat.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/tenthavenue_official" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://www.tiktok.com/@tenthavenue" target="_blank" rel="noopener" aria-label="TikTok">TT</a>
+          <a href="http://tenthavenuebandung.com/" target="_blank" rel="noopener" aria-label="Website resmi">WEB</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Jam Operasional</h4>
+        <p><b style="color:#fff">Setiap Hari</b><br>10.00 – 22.00 WIB</p>
+        <p style="margin-top:12px;color:#94A3B8;font-size:13px">Jam tenant dapat berbeda pada hari libur nasional.</p>
+      </div>
+
+      <div>
+        <h4>Lokasi</h4>
+        <p>Jl. Soekarno Hatta No. 526<br>Cijaura, Kec. Buahbatu<br>Kota Bandung, Jawa Barat 40286</p>
+        <a href="https://maps.app.goo.gl/aejedXvkkB7ifsJJA" target="_blank" rel="noopener" class="btn btn--gold" style="margin-top:18px;padding:12px 22px;font-size:13px">Buka di Google Maps</a>
+      </div>
+
+      <div>
+        <h4>Fasilitas</h4>
+        <ul class="facility-list">
+          <li><span class="ico">P</span> Parkir Luas</li>
+          <li><span class="ico">M</span> Mushola</li>
+          <li><span class="ico">N</span> Nursery Room</li>
+          <li><span class="ico">E</span> EV Charging</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Tenth Avenue Bandung. Halaman ini dibuat sebagai konsep desain berbasis sumber publik.</span>
+      <span>Informasi tenant, event, dan ketersediaan unit perlu dikonfirmasi ke manajemen.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- SCROLL PROGRESS + HEADER STATE ---------- */
+  var progress = document.getElementById('progress');
+  var header = document.getElementById('siteHeader');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+    header.classList.toggle('scrolled', h.scrollTop > 12);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* ---------- MOBILE NAV ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- TENANT DATA ---------- */
+  var tenants = [
+    {name:"Mitra10", cat:"home", catLabel:"Home & Living", floor:"L1", hours:"09.00 – 22.00 WIB", color:"#1E293B", mono:"M10", confirm:false},
+    {name:"Atria Furnishings & Mattress", cat:"home", catLabel:"Home & Living", floor:"L1", hours:"10.00 – 22.00 WIB", color:"#334155", mono:"AT", confirm:false},
+    {name:"Cinema XXI", cat:"hiburan", catLabel:"Hiburan", floor:"L1", hours:"Sesuai jadwal film", color:"#0F172A", mono:"XXI", confirm:false},
+    {name:"Funworld", cat:"hiburan", catLabel:"Hiburan", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#B45309", mono:"FW", confirm:false},
+    {name:"Kidzlandia", cat:"hiburan", catLabel:"Hiburan", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#D97706", mono:"KZ", confirm:false},
+    {name:"Solaria", cat:"fnb", catLabel:"F&B / Kuliner", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#92400E", mono:"SO", confirm:false},
+    {name:"Yoshinoya", cat:"fnb", catLabel:"F&B / Kuliner", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#7C2D12", mono:"YO", confirm:false},
+    {name:"Imperial Kitchen & Dimsum", cat:"fnb", catLabel:"F&B / Kuliner", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#1E293B", mono:"IK", confirm:false},
+    {name:"Fore Coffee", cat:"fnb", catLabel:"F&B / Kuliner", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#0F172A", mono:"FC", confirm:false},
+    {name:"Flash Coffee", cat:"fnb", catLabel:"F&B / Kuliner", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#B45309", mono:"FL", confirm:false},
+    {name:"Gokana", cat:"fnb", catLabel:"F&B / Kuliner", floor:"GF", hours:"Perlu konfirmasi", color:"#475569", mono:"GO", confirm:true},
+    {name:"Sport Station", cat:"fashion", catLabel:"Fashion & Lifestyle", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#1E293B", mono:"SS", confirm:false},
+    {name:"Cindy Yayang", cat:"fashion", catLabel:"Fashion & Lifestyle", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#7C2D12", mono:"CY", confirm:false},
+    {name:"Sociolla", cat:"fashion", catLabel:"Fashion & Lifestyle", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#334155", mono:"SC", confirm:false},
+    {name:"Optik Seis", cat:"layanan", catLabel:"Layanan / ATM", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#0F172A", mono:"OS", confirm:false},
+    {name:"Digimap", cat:"layanan", catLabel:"Layanan / ATM", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#1E293B", mono:"DG", confirm:false},
+    {name:"Photoism", cat:"layanan", catLabel:"Layanan / ATM", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#475569", mono:"PH", confirm:false},
+    {name:"IQOS", cat:"layanan", catLabel:"Layanan / ATM", floor:"GF", hours:"10.00 – 22.00 WIB", color:"#334155", mono:"IQ", confirm:false},
+    {name:"Gramedia", cat:"fashion", catLabel:"Fashion & Lifestyle", floor:"GF", hours:"Perlu konfirmasi", color:"#92400E", mono:"GR", confirm:true}
+  ];
+
+  var state = {cat:"all", floor:"all", q:""};
+  var grid = document.getElementById('tenantGrid');
+  var countEl = document.getElementById('tenantCount');
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function render(){
+    var q = state.q.trim().toLowerCase();
+    var list = tenants.filter(function(t){
+      var okCat = state.cat === 'all' || t.cat === state.cat;
+      var okFloor = state.floor === 'all' || t.floor === state.floor;
+      var okQ = !q || t.name.toLowerCase().indexOf(q) > -1 || t.catLabel.toLowerCase().indexOf(q) > -1;
+      return okCat && okFloor && okQ;
+    });
+
+    countEl.textContent = list.length;
+
+    if(!list.length){
+      var msg = state.floor === 'L2'
+        ? '<b>Belum ada data tenant L2</b>Daftar tenant yang terverifikasi dari sumber publik baru mencakup lantai GF dan L1. Hubungi manajemen untuk informasi lantai L2.'
+        : '<b>Tidak ada tenant yang cocok</b>Coba ubah kata kunci atau reset filter untuk melihat semua tenant.';
+      grid.innerHTML = '<div class="empty-state">' + msg + '</div>';
+      return;
+    }
+
+    grid.innerHTML = list.map(function(t, i){
+      return '<article class="tenant-card" style="animation-delay:' + Math.min(i * 35, 420) + 'ms">' +
+        '<div class="tenant-top">' +
+          '<span class="tenant-floor">' + esc(t.floor) + '</span>' +
+          '<span class="tenant-logo" style="background:' + t.color + '">' + esc(t.mono) + '</span>' +
+        '</div>' +
+        '<div class="tenant-body">' +
+          '<span class="tenant-cat">' + esc(t.catLabel) + '</span>' +
+          '<h3>' + esc(t.name) + (t.confirm ? '<span class="tag-confirm">Perlu konfirmasi</span>' : '') + '</h3>' +
+          '<span class="tenant-hours">' +
+            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>' +
+            esc(t.hours) +
+          '</span>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  /* category chips */
+  document.querySelectorAll('#catFilters .chip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#catFilters .chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      state.cat = btn.getAttribute('data-cat');
+      render();
+    });
+  });
+
+  /* floor chips */
+  document.querySelectorAll('#floorFilters .chip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#floorFilters .chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      state.floor = btn.getAttribute('data-floor');
+      render();
+    });
+  });
+
+  /* reset */
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    state = {cat:"all", floor:"all", q:""};
+    document.querySelectorAll('#catFilters .chip').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-cat') === 'all'); });
+    document.querySelectorAll('#floorFilters .chip').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-floor') === 'all'); });
+    document.getElementById('heroSearchInput').value = '';
+    render();
+  });
+
+  /* hero search */
+  var heroForm = document.getElementById('heroSearch');
+  var heroInput = document.getElementById('heroSearchInput');
+  heroForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    state.q = heroInput.value;
+    render();
+    document.getElementById('direktori').scrollIntoView({behavior:'smooth'});
+  });
+  document.querySelectorAll('.chip-mini').forEach(function(b){
+    b.addEventListener('click', function(){
+      heroInput.value = b.getAttribute('data-q');
+      state.q = b.getAttribute('data-q');
+      render();
+      document.getElementById('direktori').scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  render();
+
+  /* ---------- LEASING TABS ---------- */
+  var units = {
+    kios: [
+      {name:"Unit Ritel L2-14", size:"Lantai 2 · 4 x 5 m", status:"taken"},
+      {name:"Unit Ritel GF-08", size:"Ground Floor · 3 x 4 m", status:"free"},
+      {name:"Island Booth L1", size:"Lantai 1 · 3 x 3 m", status:"free"},
+      {name:"Unit Ritel L1-05", size:"Lantai 1 · 5 x 6 m", status:"taken"}
+    ],
+    atrium: [
+      {name:"Main Atrium GF", size:"Ground Floor · 6 x 6 m", status:"free"},
+      {name:"Atrium L1", size:"Lantai 1 · 4 x 4 m", status:"free"},
+      {name:"Area Bazar GF", size:"Ground Floor · 3 x 3 m per booth", status:"free"},
+      {name:"Main Atrium GF (Weekend)", size:"Ground Floor · 6 x 6 m", status:"taken"}
+    ]
+  };
+
+  var unitList = document.getElementById('unitList');
+  function renderUnits(tab){
+    unitList.innerHTML = units[tab].map(function(u){
+      var free = u.status === 'free';
+      return '<div class="unit">' +
+        '<div><h4>' + esc(u.name) + '</h4><small>' + esc(u.size) + '</small></div>' +
+        '<span class="badge ' + (free ? 'badge--free' : 'badge--taken') + '">' + (free ? 'Tersedia' : 'Terisi') + '</span>' +
+      '</div>';
+    }).join('');
+  }
+  renderUnits('kios');
+
+  document.querySelectorAll('.tab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.tab').forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      renderUnits(tab.getAttribute('data-tab'));
+    });
+  });
+
+  /* ---------- LEASE FORM (honest, no backend) ---------- */
+  var form = document.getElementById('leaseForm');
+  var status = document.getElementById('formStatus');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var brand = document.getElementById('fBrand').value.trim();
+    var type = document.getElementById('fType').value;
+    var date = document.getElementById('fDate').value;
+    var dur = document.getElementById('fDur').value.trim();
+    var wa = document.getElementById('fWa').value.trim();
+
+    if(!name || !brand || !type || !date || !dur || !wa){
+      status.className = 'form-status error show';
+      status.innerHTML = '<b>Data belum lengkap</b>Mohon lengkapi semua kolom sebelum mengirim pengajuan.';
+      return;
+    }
+
+    var summary = 'Pengajuan Sewa Space — Tenth Avenue Bandung\n' +
+      'Nama/Perusahaan: ' + name + '\n' +
+      'Nama Brand: ' + brand + '\n' +
+      'Tipe Space: ' + type + '\n' +
+      'Perkiraan Tanggal: ' + date + '\n' +
+      'Durasi: ' + dur + '\n' +
+      'WhatsApp: ' + wa;
+
+    status.className = 'form-status info show';
+    status.innerHTML = '<b>Pengajuan belum terkirim</b>' +
+      'Halaman ini belum terhubung ke sistem tim leasing atau WhatsApp resmi, jadi data Anda tidak dikirim ke mana pun dan tidak tersimpan. ' +
+      'Silakan salin ringkasan di bawah ini lalu kirimkan ke tim leasing melalui kanal resmi Tenth Avenue (Instagram @tenthavenue_official atau situs tenthavenuebandung.com).' +
+      '<br><button type="button" class="copy-btn" id="copySummary">Salin ringkasan pengajuan</button>';
+
+    var copyBtn = document.getElementById('copySummary');
+    copyBtn.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(summary).then(function(){
+          copyBtn.textContent = 'Tersalin ✓';
+        }).catch(function(){
+          copyBtn.textContent = 'Gagal menyalin — salin manual';
+        });
+      } else {
+        copyBtn.textContent = 'Clipboard tidak tersedia';
+      }
+    });
+  });
+
+  /* ---------- REVEAL ON SCROLL ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.08, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
